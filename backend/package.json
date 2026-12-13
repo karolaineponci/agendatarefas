@@ -1,7 +1,7 @@
 {
   "name": "agendatarefas-backend",
   "version": "1.0.0",
-  "description": "API REST do AgendaTarefas (Express + MySQL + JWT)",
+  "description": "API REST da Agenda de Tarefas (Express + MySQL + JWT)",
   "main": "server.js",
   "scripts": {
     "dev": "nodemon server.js",

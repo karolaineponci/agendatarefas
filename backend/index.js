@@ -17,7 +17,7 @@ const app = express();
 app.use(cors({ origin: process.env.CORS_ORIGIN || 'http://localhost:5173' }));
 app.use(express.json());
 
-app.get('/', (req, res) => res.json({ mensagem: 'API do AgendaTarefas no ar.' }));
+app.get('/', (req, res) => res.json({ mensagem: 'API da Agenda de Tarefas no ar.' }));
 
 app.use('/auth', authRoutes);
 app.use('/categorias', categoriasRoutes);

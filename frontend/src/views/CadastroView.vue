@@ -40,7 +40,7 @@ async function cadastrar() {
       <v-col md="6" class="painel-login d-none d-md-flex flex-column justify-space-between pa-12">
         <div class="d-flex align-center ga-2">
           <v-icon icon="mdi-check-decagram" size="32" />
-          <span class="text-h6 font-weight-bold">AgendaTarefas</span>
+          <span class="text-h6 font-weight-bold">Agenda de Tarefas</span>
         </div>
         <h1 class="text-h3 titulo-pagina">Crie sua conta e organize a semana em minutos.</h1>
         <div class="text-caption" style="opacity: 0.7">FACET-SNP-310 · UNEMAT</div>

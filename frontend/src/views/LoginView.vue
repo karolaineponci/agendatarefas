@@ -41,7 +41,7 @@ async function entrar() {
       <v-col md="6" class="painel-login d-none d-md-flex flex-column justify-space-between pa-12">
         <div class="d-flex align-center ga-2">
           <v-icon icon="mdi-check-decagram" size="32" />
-          <span class="text-h6 font-weight-bold">AgendaTarefas</span>
+          <span class="text-h6 font-weight-bold">Agenda de Tarefas</span>
         </div>
         <div>
           <h1 class="text-h3 titulo-pagina mb-4">Cada tarefa no seu prazo, cada prazo à vista.</h1>
@@ -56,7 +56,7 @@ async function entrar() {
         <div style="width: 100%; max-width: 380px">
           <div class="d-flex d-md-none align-center ga-2 mb-8">
             <v-icon icon="mdi-check-decagram" color="primary" size="30" />
-            <span class="text-h6 font-weight-bold">AgendaTarefas</span>
+            <span class="text-h6 font-weight-bold">Agenda de Tarefas</span>
           </div>
 
           <h2 class="text-h5 titulo-pagina mb-1">Entrar</h2>

@@ -26,7 +26,7 @@ function sair() {
   <v-navigation-drawer v-model="drawer" color="secondary" width="250">
     <div class="d-flex align-center ga-2 px-4 py-5">
       <v-icon icon="mdi-check-decagram" size="30" color="white" />
-      <span class="text-h6 font-weight-bold">AgendaTarefas</span>
+      <span class="text-h6 font-weight-bold">Agenda de Tarefas</span>
     </div>
 
     <v-list nav class="px-2">
